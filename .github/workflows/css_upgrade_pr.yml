@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Setup ruby
-        uses: ruby/setup-ruby@v1.336.0
+        uses: ruby/setup-ruby@v1.345.0
         with:
           ruby-version: ruby
           bundler-cache: false
@@ -24,7 +24,7 @@ jobs:
         uses: flatt-security/setup-takumi-guard-rubygems@v1.4.0
 
       - name: Bundle install
-        uses: ruby/setup-ruby@v1.336.0
+        uses: ruby/setup-ruby@v1.345.0
         with:
           ruby-version: ruby
           bundler-cache: true
