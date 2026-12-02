@@ -1,5 +1,10 @@
 # gifteeabukumacss-rails
 
+## 4.0.2
+
+* @giftee/abukuma-css v4.0.2 に追従
+
+
 ## 4.0.1
 
 * @giftee/abukuma-css v4.0.1 に追従
